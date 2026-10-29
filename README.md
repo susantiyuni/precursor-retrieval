@@ -36,6 +36,7 @@ precursor-retrieval/
 ├── run_all_ltr.sh         # Learning-to-rank experiment runner
 ├── requirements.txt
 └── README.md
+└── LICENSE
 ```
 
 ## Installation
