@@ -1,12 +1,10 @@
-# Annotation Guidelines: Precursor Relevance
+# Annotation Guidelines Summary
 
 ## Task Overview
 
 For each query paper and its associated candidate papers in [``subset-evaluation.jsonl``](./subset-evaluation.jsonl), you will evaluate how strongly each candidate serves as a _precursor_ to the query paper.
 
-A *precursor* is a paper that introduces ideas, methods, definitions, or results that are later directly used, extended, or refined in the query paper. The key question is:
-
-> **Does the candidate paper meaningfully contribute foundational ideas that the query paper builds on?**
+Following the scholarly lineage perspective proposed by [1]: a _precursor_ is defined as a **prior scientific work that occupies meaningful position in the intellectual lineage of a paper, such that it inherits, develops, transforms, recombines, or otherwise builds upon knowledge, concepts, methods, or evidence present in the paper.** This distinguishes precursorhood from generic topical similarity or relevance and does not require an explicit citation. 
 
 ---
 
@@ -28,15 +26,10 @@ Assign a score from **1 to 10**, where higher values indicate stronger precursor
 
 #### 1–2 — No precursor relation
 #### 3–4 — Weak precursor
-- Indirect or minor influence  
 #### 5–6 — Moderate precursor
-- Contributes partial foundational support  
 #### 7–8 — Strong precursor
-- Important for understanding the query paper  
 #### 9–10 — Essential precursor
-- Foundational work  
-- Core ideas, definitions, or results directly built upon  
-- Critical prerequisite for the query paper  
+
 ---
 
 ## Instructions
