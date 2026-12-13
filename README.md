@@ -98,7 +98,7 @@ For reference, we share our significance test results: [`significance_test`](./o
 
 ## Knowledge Graph Dataset
 
-See the detailed description of the generated knowledge graph: [zbMATH KG](./zbmath-kg), including sample data. To generate your own query–candidate pools, set up the KG in an RDF triple store (e.g., Apache Jena/Virtuoso/QLever) with a SPARQL endpoint. Please refer the documentation of your chosen triple store for setup instructions.
+See [zbmath-kg](./zbmath-kg) for detailed description of the generated knowledge graph, including the sample data. To generate your own query–candidate pools, set up the KG in an RDF triple store (e.g., Apache Jena or Virtuoso) with a SPARQL endpoint. Please refer the documentation of your chosen triple store for setup instructions.
 
 After setting up the RDF triple store, make sure that the SPARQL endpoint URL is correctly configured in [`config.py`](./src/config.py) according to your triple-store setup. Then run:
 ```
@@ -124,4 +124,4 @@ We provide human annotation guidelines and results for assessing precursor relev
 }
 ```
 ## Contact
-For questions, please open an issue or contact anon@anonymous.org
+For questions, please open an issue or contact yuni.susanti@fiz-karlsruhe.de
