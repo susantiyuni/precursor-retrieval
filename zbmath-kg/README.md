@@ -70,7 +70,7 @@ For bulk download (via _sickle_), refers to: [zbMATHOpen Harvester](https://gith
 Using raw `.jsonl` zbMATH data obtained from the API (see example: [subset-200.jsonl](./subset-200.jsonl)), run the following commands to automatically generate the RDF KG:
 
 ```bash
-python create-rdf-v2.py --inp data/subset-200.jsonl --out data/subset-200.ttl --nt 0
+python create-rdf-cleaned.py --inp data/subset-200.jsonl --out data/subset-200.ttl --nt 0
 ```
 
 ## License
