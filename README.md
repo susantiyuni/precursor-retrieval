@@ -1,4 +1,4 @@
-# Historically-Grounded Retrieval of Scholarly Research Beyond Citations
+# Historically-Grounded Retrieval of Scholarly Research Beyond Citations (ECIR'27)
 
 We introduce *historically-grounded* **precursor retrieval**, a novel scholarly information retrieval task aimed at identifying influential prior scientific work beyond explicit citations.
 
